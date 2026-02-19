@@ -1,0 +1,17 @@
+{
+  "name": "sydney-events-platform",
+  "version": "1.0.0",
+  "description": "MERN stack Sydney events platform with scraping, listing, and admin dashboard",
+  "scripts": {
+    "server": "cd server && node server.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && node seed.js",
+    "render-build": "cd server && npm install && cd ../client && npm install && npm run build",
+    "start": "cd server && node server.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
